@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Try the paste confirmation</title>
+    <link data-trunk rel="rust" data-wasm-opt-params="--enable-bulk-memory --enable-bulk-memory-opt --enable-sign-ext --enable-nontrapping-float-to-int">
+    <link data-trunk rel="copy-dir" href="src">
+    <style>
+      body { margin: 0; background: #0a0a0a; color: white; font: 16px monospace; }
+      canvas { display: block; }
+      canvas:focus-visible { outline: 2px solid #8cc9ad; outline-offset: -2px; }
+    </style>
+  </head>
+  <body>
+    <noscript>Enable JavaScript to run the Rust demo, or follow the code in the article.</noscript>
+    <script>
+      // Tab belongs to the terminal while it has focus. Esc also hands
+      // focus back to the article, even after the decision has been made.
+      document.addEventListener("keydown", (event) => {
+        if (event.target.tagName !== "CANVAS") return;
+        if (event.key === "Tab") event.preventDefault();
+        if (event.key === "Escape") window.frameElement?.closest("figure")?.querySelector("a")?.focus();
+      });
+    </script>
+  </body>
+</html>
