@@ -8,7 +8,8 @@
     <link data-trunk rel="rust" data-wasm-opt-params="--enable-bulk-memory --enable-bulk-memory-opt --enable-sign-ext --enable-nontrapping-float-to-int">
     <link data-trunk rel="copy-dir" href="src">
     <style>
-      body { margin: 0; background: #0a0a0a; color: white; font: 16px monospace; }
+      html, body { width: 100%; height: 100%; }
+      body { margin: 0; background: #0a0a0a; color: white; font: 16px monospace; overflow: hidden; }
       canvas { display: block; }
       canvas:focus-visible { outline: 2px solid #8cc9ad; outline-offset: -2px; }
     </style>
@@ -21,7 +22,7 @@
       document.addEventListener("keydown", (event) => {
         if (event.target.tagName !== "CANVAS") return;
         if (event.key === "Tab") event.preventDefault();
-        if (event.key === "Escape") window.frameElement?.closest("figure")?.querySelector("a")?.focus();
+        if (event.key === "Escape") window.frameElement?.closest("figure")?.querySelector("button")?.focus();
       });
     </script>
   </body>
