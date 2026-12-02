@@ -6,7 +6,7 @@ The companion examples for **Adding mouse support to a Ratatui dialog without br
 | --- | --- | --- |
 | 1. Manual | [Ratatui layout](src/layout.rs), [focus, hit testing and activation](src/manual.rs) | `cargo run --locked -- manual` |
 | 2. Buttons | Same layout, [two ratcn buttons](src/buttons.rs) | `cargo run --locked -- buttons` |
-| 3. Dialog | [A ratcn dialog with two actions](src/dialog.rs) | `cargo run --locked -- dialog` |
+| 3. Dialog | [A Nord-themed ratcn dialog](src/dialog.rs); drag its border, then click either action | `cargo run --locked -- dialog` |
 
 Press Ctrl+C to exit. All three use the [same state and shortcuts](src/main.rs) and the [ratcn docs demo host](https://github.com/kristoferlund/ratcn/tree/e705c68b64cede5aa2425d6d0694336f1fc51400/demos/shared) for a terminal or browser. Stage 1 uses the host’s normalized events, but no ratcn controls or event routing.
 
