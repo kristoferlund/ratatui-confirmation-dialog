@@ -1,6 +1,6 @@
 # One confirmation dialog, three implementations
 
-The companion examples for **Adding mouse support to a Ratatui dialog without breaking keyboard shortcuts**. You renamed a note from “Trip notes” to “Summer in Stockholm”. Discard the unsaved change? `y` restores the saved title; `n` or Esc keeps your edit. Keep starts focused. Try Tab then Enter, or click either button and see which title you end up with.
+The companion examples for **Adding mouse support to a Ratatui dialog without breaking keyboard shortcuts**. You renamed a note from “Trip notes” to “Summer in Stockholm”. The question is **Discard unsaved changes?** Click **Yes** or press `y` to restore the saved title. Click **No** or press `n` to keep your edit. No has focus initially, so Enter keeps the edit too. Esc dismisses the question without discarding.
 
 | Stage | What the application implements | Run locally |
 | --- | --- | --- |
