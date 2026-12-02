@@ -1,6 +1,6 @@
 # One confirmation dialog, three implementations
 
-The companion examples for **Adding mouse support to a Ratatui dialog without breaking keyboard shortcuts**. In each version, `y` pastes the sample `git status` into a simulated pane; `n` or Esc cancels. Cancel starts focused. Try Tab then Enter, or click either button. Nothing is executed.
+The companion examples for **Adding mouse support to a Ratatui dialog without breaking keyboard shortcuts**. You renamed a note from “Trip notes” to “Summer in Stockholm”. Discard the unsaved change? `y` restores the saved title; `n` or Esc keeps your edit. Keep starts focused. Try Tab then Enter, or click either button and see which title you end up with.
 
 | Stage | What the application implements | Run locally |
 | --- | --- | --- |
